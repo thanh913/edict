@@ -1,0 +1,18 @@
+[project]
+name = "edict"
+version = "0.1.0"
+description = "An LLM inference engine built on Monarch actors"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.128.5",
+    "flashinfer-python>=0.6.3",
+    "numpy>=2.4.2",
+    "safetensors>=0.7.0",
+    "torch>=2.10.0",
+    "torchmonarch>=0.3.0",
+    "transformers>=5.1.0",
+    "uvicorn>=0.40.0",
+    "xxhash>=3.6.0",
+    "aiohttp>=3.11.0",
+]
